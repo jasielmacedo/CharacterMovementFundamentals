@@ -1,0 +1,23 @@
+{
+  "name": "com.jasielmacedo.character-movement-fundamentals",
+  "version": "1.0.0",
+  "displayName": "Character Movement Fundamentals",
+  "description": "A rigidbody-based character movement system. A collection of scripts, components and prefabs that will help you quickly set up characters that can move around and react to any 3D game environment in a physically believable way.",
+  "unity": "2019.1",
+  "author": {
+    "name": "Jasiel Macedo",
+    "url": "https://github.com/jasielmacedo/CharacterMovementFundamentals"
+  },
+  "keywords": [
+    "character",
+    "movement",
+    "controller",
+    "rigidbody",
+    "physics",
+    "3d",
+    "first-person",
+    "third-person",
+    "camera"
+  ],
+  "license": "MIT"
+}
